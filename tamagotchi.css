@@ -1,0 +1,121 @@
+body {
+    background-color: #bcbcbc;
+}
+@font-face {
+  font-family: pixel;
+  src: url(dogicapixel.ttf);
+}
+
+* {
+    image-rendering: pixelated;
+}
+
+#food {
+    position:absolute;
+    top:-200px; /*40px is mouth height*/
+    left:18px;
+    z-index:80;
+    width:50px;
+}
+#food.feeding {
+    transition: top 3s;
+    top:40px;
+}
+
+#cage {
+    display:block;
+    margin:40px;
+    background-color: rgb(123, 137, 141);
+    border: 5px solid rgb(43, 44, 47);
+    box-shadow: inset 0px 0px 15px 1px #21272d;
+    width: 80vw;
+    min-width: 370px;
+    height:40vh;
+    min-height: 230px;
+    overflow:hidden;
+}
+
+#status-box {
+    font-family: pixel;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    color: rgb(19, 40, 63);
+    background-color: rgb(123, 137, 141);
+    border: 5px solid rgb(43, 44, 47);
+    box-shadow: inset 0px 0px 15px 1px #21272d;
+    width: 350px;
+    height:100px;
+    margin:auto;
+    text-align: center;
+    padding:10px;
+}
+
+
+#movement-container {
+    display:block;
+    position:relative;
+    margin:auto;
+    width:0px;
+    top: 45%;
+    left:100px;
+    
+}
+#movement-container.moveleft {
+    transition: left 8s;
+    left:-200px;
+}
+#movement-container.moveright {
+    transition: left 8s;
+    left:100px;
+}
+#anim-tamagotchi.moveright {
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+}
+
+
+#movement-container.fallright {
+    transition: left .5s;
+    left:105px;
+}
+
+#tamagotchi {
+    display:block;
+    position:relative;
+    width:fit-content;
+    image-rendering: pixelated;
+}
+#tamagotchi img {
+    color: white;
+    width:100px;
+}
+
+
+#face {
+    position:absolute;
+    top:11px;
+    left:-5px;
+}
+#body {
+    position:absolute;
+}
+
+
+#anim-tamagotchi {
+    display:none;
+    position:relative;
+    width:fit-content;
+    image-rendering: pixelated;
+}
+#anim-tamagotchi img {
+    color: white;
+    width:100px;
+}
+#anim-face {
+    position:absolute;
+    top:11px;
+    left:-5px;
+}
+#anim-body {
+    position:absolute;
+}
